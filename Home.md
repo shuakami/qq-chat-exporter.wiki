@@ -1,17 +1,14 @@
-# QQ Chat Exporter Wiki
+QQ Chat Exporter (QCE) 是一个 QQ 聊天记录导出工具，支持导出为 HTML、JSON、TXT、Excel 等格式，可完整保存图片和视频。
 
-欢迎使用 QCE！这里是项目文档中心。
+## 📖 文档
 
-## 📖 用户文档
+- [[使用手册]] - 完整使用教程
 
-- [[使用手册]] - 完整的使用教程，从下载到导出
+## 🔧 开发者
 
-## 🔧 开发文档
+- [API Reference](https://deepwiki.com/shuakami/qq-chat-exporter) - DeepWiki 自动生成
 
-- [API Reference](https://deepwiki.com/shuakami/qq-chat-exporter) - DeepWiki 自动生成的 API 文档
+## 🔗 链接
 
-## 🔗 快速链接
-
-- [下载最新版本](https://github.com/shuakami/qq-chat-exporter/releases)
-- [提交 Issue](https://github.com/shuakami/qq-chat-exporter/issues)
-- [项目主页](https://github.com/shuakami/qq-chat-exporter)
+- [下载](https://github.com/shuakami/qq-chat-exporter/releases)
+- [Issues](https://github.com/shuakami/qq-chat-exporter/issues)
