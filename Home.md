@@ -2,11 +2,11 @@ QQ Chat Exporter (QCE) 是一个 QQ 聊天记录导出工具，支持导出为 H
 
 ## 📖 文档
 
-- [[使用手册]] - 完整使用教程
+- [[使用手册]]
 
 ## 🔧 开发者
 
-- [API Reference](https://deepwiki.com/shuakami/qq-chat-exporter) - DeepWiki 自动生成
+- [API Reference](https://deepwiki.com/shuakami/qq-chat-exporter)
 
 ## 🔗 链接
 
